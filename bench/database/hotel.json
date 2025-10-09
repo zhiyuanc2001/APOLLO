@@ -1,0 +1,542 @@
+{
+    "HT964": {
+        "hotel_id": "HT964",
+        "city": "San Francisco",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT494": {
+        "hotel_id": "HT494",
+        "city": "San Francisco",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT876": {
+        "hotel_id": "HT876",
+        "city": "San Francisco",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT530": {
+        "hotel_id": "HT530",
+        "city": "San Francisco",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT141": {
+        "hotel_id": "HT141",
+        "city": "San Francisco",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT365": {
+        "hotel_id": "HT365",
+        "city": "San Francisco",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT623": {
+        "hotel_id": "HT623",
+        "city": "Seattle",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT597": {
+        "hotel_id": "HT597",
+        "city": "Seattle",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT514": {
+        "hotel_id": "HT514",
+        "city": "Seattle",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT902": {
+        "hotel_id": "HT902",
+        "city": "Seattle",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT410": {
+        "hotel_id": "HT410",
+        "city": "Seattle",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT588": {
+        "hotel_id": "HT588",
+        "city": "Seattle",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT466": {
+        "hotel_id": "HT466",
+        "city": "Los Angeles",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT697": {
+        "hotel_id": "HT697",
+        "city": "Los Angeles",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT616": {
+        "hotel_id": "HT616",
+        "city": "Los Angeles",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT388": {
+        "hotel_id": "HT388",
+        "city": "Los Angeles",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT243": {
+        "hotel_id": "HT243",
+        "city": "Los Angeles",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT873": {
+        "hotel_id": "HT873",
+        "city": "Los Angeles",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT197": {
+        "hotel_id": "HT197",
+        "city": "San Diego",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT918": {
+        "hotel_id": "HT918",
+        "city": "San Diego",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT356": {
+        "hotel_id": "HT356",
+        "city": "San Diego",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT645": {
+        "hotel_id": "HT645",
+        "city": "San Diego",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT822": {
+        "hotel_id": "HT822",
+        "city": "San Diego",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT929": {
+        "hotel_id": "HT929",
+        "city": "San Diego",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT250": {
+        "hotel_id": "HT250",
+        "city": "Dallas",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT417": {
+        "hotel_id": "HT417",
+        "city": "Dallas",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT201": {
+        "hotel_id": "HT201",
+        "city": "Dallas",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT175": {
+        "hotel_id": "HT175",
+        "city": "Dallas",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT970": {
+        "hotel_id": "HT970",
+        "city": "Dallas",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT800": {
+        "hotel_id": "HT800",
+        "city": "Dallas",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT438": {
+        "hotel_id": "HT438",
+        "city": "Houston",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT583": {
+        "hotel_id": "HT583",
+        "city": "Houston",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT673": {
+        "hotel_id": "HT673",
+        "city": "Houston",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT462": {
+        "hotel_id": "HT462",
+        "city": "Houston",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT544": {
+        "hotel_id": "HT544",
+        "city": "Houston",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT423": {
+        "hotel_id": "HT423",
+        "city": "Houston",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT725": {
+        "hotel_id": "HT725",
+        "city": "Chicago",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT755": {
+        "hotel_id": "HT755",
+        "city": "Chicago",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT309": {
+        "hotel_id": "HT309",
+        "city": "Chicago",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT553": {
+        "hotel_id": "HT553",
+        "city": "Chicago",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT986": {
+        "hotel_id": "HT986",
+        "city": "Chicago",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT633": {
+        "hotel_id": "HT633",
+        "city": "Chicago",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT366": {
+        "hotel_id": "HT366",
+        "city": "Boston",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT163": {
+        "hotel_id": "HT163",
+        "city": "Boston",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT924": {
+        "hotel_id": "HT924",
+        "city": "Boston",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT661": {
+        "hotel_id": "HT661",
+        "city": "Boston",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT114": {
+        "hotel_id": "HT114",
+        "city": "Boston",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT836": {
+        "hotel_id": "HT836",
+        "city": "Boston",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT960": {
+        "hotel_id": "HT960",
+        "city": "New York",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT508": {
+        "hotel_id": "HT508",
+        "city": "New York",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT827": {
+        "hotel_id": "HT827",
+        "city": "New York",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT944": {
+        "hotel_id": "HT944",
+        "city": "New York",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT903": {
+        "hotel_id": "HT903",
+        "city": "New York",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT784": {
+        "hotel_id": "HT784",
+        "city": "New York",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT740": {
+        "hotel_id": "HT740",
+        "city": "Miami",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT101": {
+        "hotel_id": "HT101",
+        "city": "Miami",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT726": {
+        "hotel_id": "HT726",
+        "city": "Miami",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT605": {
+        "hotel_id": "HT605",
+        "city": "Miami",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT947": {
+        "hotel_id": "HT947",
+        "city": "Miami",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT988": {
+        "hotel_id": "HT988",
+        "city": "Miami",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT441": {
+        "hotel_id": "HT441",
+        "city": "Orlando",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT349": {
+        "hotel_id": "HT349",
+        "city": "Orlando",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT433": {
+        "hotel_id": "HT433",
+        "city": "Orlando",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT820": {
+        "hotel_id": "HT820",
+        "city": "Orlando",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT991": {
+        "hotel_id": "HT991",
+        "city": "Orlando",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT164": {
+        "hotel_id": "HT164",
+        "city": "Orlando",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT295": {
+        "hotel_id": "HT295",
+        "city": "Washington",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT681": {
+        "hotel_id": "HT681",
+        "city": "Washington",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT327": {
+        "hotel_id": "HT327",
+        "city": "Washington",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT344": {
+        "hotel_id": "HT344",
+        "city": "Washington",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT922": {
+        "hotel_id": "HT922",
+        "city": "Washington",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT245": {
+        "hotel_id": "HT245",
+        "city": "Washington",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT656": {
+        "hotel_id": "HT656",
+        "city": "Phoenix",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT558": {
+        "hotel_id": "HT558",
+        "city": "Phoenix",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT193": {
+        "hotel_id": "HT193",
+        "city": "Phoenix",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT182": {
+        "hotel_id": "HT182",
+        "city": "Phoenix",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT427": {
+        "hotel_id": "HT427",
+        "city": "Phoenix",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT996": {
+        "hotel_id": "HT996",
+        "city": "Phoenix",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT620": {
+        "hotel_id": "HT620",
+        "city": "Portland",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT601": {
+        "hotel_id": "HT601",
+        "city": "Portland",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT211": {
+        "hotel_id": "HT211",
+        "city": "Portland",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT408": {
+        "hotel_id": "HT408",
+        "city": "Portland",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT664": {
+        "hotel_id": "HT664",
+        "city": "Portland",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT398": {
+        "hotel_id": "HT398",
+        "city": "Portland",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    },
+    "HT823": {
+        "hotel_id": "HT823",
+        "city": "Las Vegas",
+        "accommodation_type": "chain_hotel",
+        "category": "economy"
+    },
+    "HT660": {
+        "hotel_id": "HT660",
+        "city": "Las Vegas",
+        "accommodation_type": "chain_hotel",
+        "category": "comfort"
+    },
+    "HT440": {
+        "hotel_id": "HT440",
+        "city": "Las Vegas",
+        "accommodation_type": "independent_hotel",
+        "category": "economy"
+    },
+    "HT934": {
+        "hotel_id": "HT934",
+        "city": "Las Vegas",
+        "accommodation_type": "independent_hotel",
+        "category": "comfort"
+    },
+    "HT653": {
+        "hotel_id": "HT653",
+        "city": "Las Vegas",
+        "accommodation_type": "homestay",
+        "category": "economy"
+    },
+    "HT308": {
+        "hotel_id": "HT308",
+        "city": "Las Vegas",
+        "accommodation_type": "homestay",
+        "category": "comfort"
+    }
+}

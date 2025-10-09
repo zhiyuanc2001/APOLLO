@@ -1,0 +1,87 @@
+[
+    { "music_name": "Shape of You", "genre": "pop", "artist": "Ed Sheeran" },
+    { "music_name": "Perfect", "genre": "pop", "artist": "Ed Sheeran" },
+    { "music_name": "Thinking Out Loud", "genre": "pop", "artist": "Ed Sheeran" },
+    { "music_name": "Photograph", "genre": "pop", "artist": "Ed Sheeran" },
+    { "music_name": "Castle on the Hill", "genre": "pop", "artist": "Ed Sheeran" },
+
+    { "music_name": "Love Story", "genre": "pop", "artist": "Taylor Swift" },
+    { "music_name": "You Belong With Me", "genre": "pop", "artist": "Taylor Swift" },
+    { "music_name": "Blank Space", "genre": "pop", "artist": "Taylor Swift" },
+    { "music_name": "Shake It Off", "genre": "pop", "artist": "Taylor Swift" },
+    { "music_name": "Style", "genre": "pop", "artist": "Taylor Swift" },
+  
+    { "music_name": "Sorry", "genre": "pop", "artist": "Justin Bieber" },
+    { "music_name": "Love Yourself", "genre": "pop", "artist": "Justin Bieber" },
+    { "music_name": "What Do You Mean?", "genre": "pop", "artist": "Justin Bieber" },
+    { "music_name": "Baby", "genre": "pop", "artist": "Justin Bieber" },
+    { "music_name": "Peaches", "genre": "pop", "artist": "Justin Bieber" },
+  
+    { "music_name": "Rolling in the Deep", "genre": "pop", "artist": "Adele" },
+    { "music_name": "Someone Like You", "genre": "pop", "artist": "Adele" },
+    { "music_name": "Hello", "genre": "pop", "artist": "Adele" },
+    { "music_name": "Set Fire to the Rain", "genre": "pop", "artist": "Adele" },
+    { "music_name": "Send My Love (To Your New Lover)", "genre": "pop", "artist": "Adele" },
+
+    { "music_name": "Poker Face", "genre": "pop", "artist": "Lady Gaga" },
+    { "music_name": "Bad Romance", "genre": "pop", "artist": "Lady Gaga" },
+    { "music_name": "Shallow", "genre": "pop", "artist": "Lady Gaga" },
+    { "music_name": "Born This Way", "genre": "pop", "artist": "Lady Gaga" },
+
+    { "music_name": "Firework", "genre": "pop", "artist": "Katy Perry" },
+    { "music_name": "Roar", "genre": "pop", "artist": "Katy Perry" },
+    { "music_name": "Dark Horse", "genre": "pop", "artist": "Katy Perry" },
+    { "music_name": "Teenage Dream", "genre": "pop", "artist": "Katy Perry" },
+
+
+    { "music_name": "Bohemian Rhapsody", "genre": "rock", "artist": "Queen" },
+    { "music_name": "We Will Rock You", "genre": "rock", "artist": "Queen" },
+    { "music_name": "We Are the Champions", "genre": "rock", "artist": "Queen" },
+    { "music_name": "Another One Bites the Dust", "genre": "rock", "artist": "Queen" },
+    { "music_name": "Don't Stop Me Now", "genre": "rock", "artist": "Queen" },
+  
+    { "music_name": "Hey Jude", "genre": "rock", "artist": "The Beatles" },
+    { "music_name": "Let It Be", "genre": "rock", "artist": "The Beatles" },
+    { "music_name": "Come Together", "genre": "rock", "artist": "The Beatles" },
+    { "music_name": "Yesterday", "genre": "rock", "artist": "The Beatles" },
+    { "music_name": "Help!", "genre": "rock", "artist": "The Beatles" },
+  
+    { "music_name": "Hotel California", "genre": "rock", "artist": "Eagles" },
+    { "music_name": "Take It Easy", "genre": "rock", "artist": "Eagles" },
+    { "music_name": "Desperado", "genre": "rock", "artist": "Eagles" },
+    { "music_name": "Life in the Fast Lane", "genre": "rock", "artist": "Eagles" },
+    { "music_name": "New Kid in Town", "genre": "rock", "artist": "Eagles" },
+  
+    { "music_name": "Paint It Black", "genre": "rock", "artist": "The Rolling Stones" },
+    { "music_name": "Angie", "genre": "rock", "artist": "The Rolling Stones" },
+    { "music_name": "Gimme Shelter", "genre": "rock", "artist": "The Rolling Stones" },
+    { "music_name": "Satisfaction", "genre": "rock", "artist": "The Rolling Stones" },
+    { "music_name": "Start Me Up", "genre": "rock", "artist": "The Rolling Stones" },
+
+
+    { "music_name": "Lose Yourself", "genre": "rap", "artist": "Eminem" },
+    { "music_name": "The Real Slim Shady", "genre": "rap", "artist": "Eminem" },
+    { "music_name": "Without Me", "genre": "rap", "artist": "Eminem" },
+    { "music_name": "Love the Way You Lie", "genre": "rap", "artist": "Eminem" },
+    { "music_name": "Not Afraid", "genre": "rap", "artist": "Eminem" },
+    
+    { "music_name": "God's Plan", "genre": "rap", "artist": "Drake" },
+    { "music_name": "In My Feelings", "genre": "rap", "artist": "Drake" },
+    { "music_name": "Hotline Bling", "genre": "rap", "artist": "Drake" },
+    { "music_name": "Started From the Bottom", "genre": "rap", "artist": "Drake" },
+    { "music_name": "One Dance", "genre": "rap", "artist": "Drake" },
+    
+    { "music_name": "HUMBLE.", "genre": "rap", "artist": "Kendrick Lamar" },
+    { "music_name": "DNA.", "genre": "rap", "artist": "Kendrick Lamar" },
+    { "music_name": "Alright", "genre": "rap", "artist": "Kendrick Lamar" },
+    { "music_name": "Swimming Pools (Drank)", "genre": "rap", "artist": "Kendrick Lamar" },
+    { "music_name": "King Kunta", "genre": "rap", "artist": "Kendrick Lamar" },
+    
+    { "music_name": "Empire State of Mind", "genre": "rap", "artist": "Jay-Z" },
+    { "music_name": "99 Problems", "genre": "rap", "artist": "Jay-Z" },
+    { "music_name": "Hard Knock Life (Ghetto Anthem)", "genre": "rap", "artist": "Jay-Z" },
+    { "music_name": "Big Pimpin'", "genre": "rap", "artist": "Jay-Z" },
+    { "music_name": "Dirt Off Your Shoulder", "genre": "rap", "artist": "Jay-Z" }
+
+]
+  

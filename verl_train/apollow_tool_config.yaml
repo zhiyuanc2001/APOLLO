@@ -1,0 +1,1068 @@
+tools:
+- class_name: apollow.GetBusEta
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_bus_eta
+      description: Get the next bus arrival time (ETA) for a specific route at a given
+        location
+      parameters:
+        type: object
+        properties:
+          city:
+            type: string
+            description: The city where the bus operates, such as 'San Francisco'.
+          route_number:
+            type: string
+            description: The bus route number, such as '327'.
+          location:
+            type: string
+            description: The bus stop location, such as '28 Market Street'.
+          current_time:
+            type: string
+            description: The current time in HH:MM format, such as '08:03'.
+        required:
+        - city
+        - route_number
+        - location
+        - current_time
+- class_name: apollow.GetDistance
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_distance
+      description: Get the distance between two locations in a specific city
+      parameters:
+        type: object
+        properties:
+          city:
+            type: string
+            description: The city where the locations are, such as 'San Francisco'.
+          location_1:
+            type: string
+            description: The first location address, such as '28 Market Street'.
+          location_2:
+            type: string
+            description: The second location address, such as '34 Pine Street'.
+        required:
+        - city
+        - location_1
+        - location_2
+- class_name: apollow.GetWeather
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_weather
+      description: Get weather information for a specific city and date
+      parameters:
+        type: object
+        properties:
+          city:
+            type: string
+            description: The city to get weather for, such as 'San Francisco'.
+          date:
+            type: string
+            description: The date to get weather for in YYYY-MM-DD format, such as
+              '2025-03-01'.
+        required:
+        - city
+        - date
+- class_name: apollow.RequestRide
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: request_ride
+      description: Request a ride from origin to destination in a specific city
+      parameters:
+        type: object
+        properties:
+          city:
+            type: string
+            description: The city where the ride is requested, such as 'San Francisco'.
+          origin:
+            type: string
+            description: The pickup location, such as '28 Market Street'.
+          destination:
+            type: string
+            description: The drop-off location, such as '34 Pine Street'.
+        required:
+        - city
+        - origin
+        - destination
+- class_name: apollow.TransportRecommendation
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: transport_recommendation
+      description: Provide the transport recommendation for the user.
+      parameters:
+        type: object
+        properties:
+          recommendation:
+            type: string
+            description: The recommendation result, such as 'walk'.
+            enum:
+            - walk
+            - bike
+            - ride
+            - bus
+        required:
+        - recommendation
+- class_name: apollow.SearchFlight
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_flight
+      description: Search for flights from origin to destination on a specific date
+      parameters:
+        type: object
+        properties:
+          date:
+            type: string
+            description: The departure date in YYYY-MM-DD format, such as '2025-04-01'.
+          origin:
+            type: string
+            description: The departure city, such as 'San Francisco'.
+          destination:
+            type: string
+            description: The arrival city, such as 'New York'.
+        required:
+        - date
+        - origin
+        - destination
+- class_name: apollow.SearchHotel
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_hotel
+      description: Search for hotels in a specific city on a specific date
+      parameters:
+        type: object
+        properties:
+          date:
+            type: string
+            description: The check-in date in YYYY-MM-DD format, such as '2025-04-01'.
+          city:
+            type: string
+            description: The city to search for hotels, such as 'San Francisco'.
+        required:
+        - date
+        - city
+- class_name: apollow.BookFlight
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: book_flight
+      description: Book a flight with specified flight ID, payment method and insurance
+        option
+      parameters:
+        type: object
+        properties:
+          flight_id:
+            type: string
+            description: The flight ID to book, such as 'FL1231'.
+          payment_method:
+            type: string
+            description: The payment method for booking.
+            enum:
+            - credit_card
+            - PayPal
+            - apple_pay
+          insurance:
+            type: string
+            description: Whether to purchase travel insurance.
+            enum:
+            - 'yes'
+            - 'no'
+        required:
+        - flight_id
+        - payment_method
+        - insurance
+- class_name: apollow.BookHotel
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: book_hotel
+      description: Book a hotel with specified hotel ID and payment method
+      parameters:
+        type: object
+        properties:
+          hotel_id:
+            type: string
+            description: The hotel ID to book, such as 'HT001'.
+          payment_method:
+            type: string
+            description: The payment method for booking.
+            enum:
+            - credit_card
+            - PayPal
+            - apple_pay
+        required:
+        - hotel_id
+        - payment_method
+- class_name: apollow.SearchMusic
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_music
+      description: Search for music based on genre and/or artist criteria
+      parameters:
+        type: object
+        properties:
+          genre:
+            type: string
+            description: The music genre to search for, such as 'rock'.
+            enum:
+            - pop
+            - rock
+            - rap
+          artist:
+            type: string
+            description: The artist name to search for, such as 'Taylor Swift'.
+        required:
+        - genre
+        - artist
+- class_name: apollow.SearchMovie
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_movie
+      description: Search for movies on a specific date, optionally filtered by movie
+        genre and cinema
+      parameters:
+        type: object
+        properties:
+          date:
+            type: string
+            description: The date to search for movies in YYYY-MM-DD format, such
+              as '2025-02-01'.
+          genre:
+            type: string
+            description: The movie genre, such as 'action'.
+          cinema:
+            type: string
+            description: The cinema showing the movie, such as 'AMC Theatres'.
+        required:
+        - date
+        - genre
+        - cinema
+- class_name: apollow.BookMovieTicket
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: book_movie_ticket
+      description: Book a movie ticket with specified movie ID, hall type and payment
+        method
+      parameters:
+        type: object
+        properties:
+          movie_id:
+            type: string
+            description: The movie ID to book, such as '329'.
+          hall_type:
+            type: string
+            description: The type of movie hall.
+            enum:
+            - standard
+            - IMAX
+          payment_method:
+            type: string
+            description: The payment method for booking.
+            enum:
+            - credit_card
+            - PayPal
+            - apple_pay
+        required:
+        - movie_id
+        - hall_type
+        - payment_method
+- class_name: apollow.OrderFoodDelivery
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: order_food_delivery
+      description: Order food delivery with specified food category, delivery address,
+        speed and cutlery option
+      parameters:
+        type: object
+        properties:
+          food_category:
+            type: string
+            description: The category of food to order, such as 'hot_pot', 'japanese_cuisine',
+              'light_meal', 'pizza'.
+          delivery_address:
+            type: string
+            description: The delivery address, such as '234 Lake Eola Park'.
+          delivery_speed:
+            type: string
+            description: The delivery speed option.
+            enum:
+            - standard
+            - express
+          need_cutlery:
+            type: string
+            description: Whether cutlery is needed.
+            enum:
+            - 'yes'
+            - 'no'
+        required:
+        - food_category
+        - delivery_address
+        - delivery_speed
+        - need_cutlery
+- class_name: apollow.SearchBeverageID
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_beverage_id
+      description: Search for beverage ID in a specific city on a specific date
+      parameters:
+        type: object
+        properties:
+          date:
+            type: string
+            description: The date to search for beverages in YYYY-MM-DD format, such
+              as '2025-02-01'.
+          city:
+            type: string
+            description: The city to search for beverage, such as 'San Francisco'.
+        required:
+        - date
+        - city
+- class_name: apollow.OrderBeverage
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: order_beverage
+      description: Order a beverage with specified beverage ID, ice level and sugar
+        level
+      parameters:
+        type: object
+        properties:
+          beverage_id:
+            type: string
+            description: The beverage ID to order, such as 'BE031'.
+          ice_level:
+            type: string
+            description: The ice level preference.
+            enum:
+            - regular
+            - less_ice
+            - room_temperature
+          sugar_level:
+            type: string
+            description: The sugar level preference.
+            enum:
+            - regular
+            - less_sugar
+            - no_sugar
+        required:
+        - beverage_id
+        - ice_level
+        - sugar_level
+- class_name: apollow.EmailAssistant
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: email_assistant
+      description: Simulate sending and receiving emails, including subject, sender,
+        recipient, and body.
+      parameters:
+        type: object
+        properties:
+          action:
+            type: string
+            enum:
+            - send
+            - receive
+            description: 'Action to perform: ''send'' to send an email, ''receive''
+              to fetch received emails.'
+          subject:
+            type: string
+            description: Subject of the email.
+          sender:
+            type: string
+            description: Sender's email address.
+          recipient:
+            type: string
+            description: Recipient's email address.
+          body:
+            type: string
+            description: Body content of the email.
+        required:
+        - action
+- class_name: apollow.TranslationTool
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: translation_tool
+      description: Translate text between two languages and provide detailed explanations
+        of the translation.
+      parameters:
+        type: object
+        properties:
+          source_language:
+            type: string
+            description: The source language of the text to translate.
+          target_language:
+            type: string
+            description: The target language for the translation.
+          text:
+            type: string
+            description: The text to be translated.
+        required:
+        - source_language
+        - target_language
+        - text
+- class_name: apollow.PushNotification
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: push_notification
+      description: Send push notifications to users with various types of messages
+        (reminders, updates, alerts).
+      parameters:
+        type: object
+        properties:
+          recipient:
+            type: string
+            description: The recipient of the push notification, e.g., user email
+              or ID.
+          notification_type:
+            type: string
+            description: 'Type of notification: ''Reminder'', ''Update'', or ''Alert''.'
+          content:
+            type: string
+            description: The content of the push notification.
+        required:
+        - recipient
+        - notification_type
+        - content
+- class_name: apollow.GetLatestMessages
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_latest_messages
+      description: Retrieve the latest messages from a messaging platform, such as
+        SMS, chat, or social media.
+      parameters:
+        type: object
+        properties:
+          message_type:
+            type: string
+            description: 'Type of message: ''text'', ''image'', ''video'', etc.'
+        required: []
+- class_name: apollow.GameRecommendation
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: game_recommendation
+      description: Recommend games based on genre, platform, and minimum rating.
+      parameters:
+        type: object
+        properties:
+          genre:
+            type: string
+            description: Preferred game genre, e.g., 'Action', 'RPG', 'Simulation'.
+          platform:
+            type: string
+            description: Preferred gaming platform, e.g., 'PC', 'PS4', 'Xbox'.
+          min_rating:
+            type: number
+            description: Minimum rating to filter recommended games, e.g., 4.0.
+        required:
+        - genre
+- class_name: apollow.PlayerStatsQuery
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: player_stats_query
+      description: Query a player's performance stats in a specific game.
+      parameters:
+        type: object
+        properties:
+          game_name:
+            type: string
+            description: The game in which the player’s stats will be checked, e.g.,
+              'Overwatch', 'Fortnite'.
+          player_id:
+            type: string
+            description: The player's unique ID or username.
+        required:
+        - game_name
+        - player_id
+- class_name: apollow.MultiplayerMatchmaking
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: multiplayer_matchmaking
+      description: Match players in a multiplayer game based on their skill level
+        and available time.
+      parameters:
+        type: object
+        properties:
+          game_name:
+            type: string
+            description: The game to match players in, e.g., 'Overwatch', 'Apex Legends'.
+          skill_level:
+            type: string
+            description: The skill level of the player, e.g., 'Bronze', 'Silver',
+              'Gold', 'Platinum'.
+          available_time:
+            type: string
+            description: The available time for playing the game, e.g., '15 minutes',
+              '1 hour'.
+        required:
+        - game_name
+        - skill_level
+        - available_time
+- class_name: apollow.CourseSearch
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: course_search
+      description: Search for available courses by subject or level.
+      parameters:
+        type: object
+        properties:
+          subject:
+            type: string
+            description: The subject area to search for, e.g., 'Mathematics', 'Computer
+              Science'.
+          level:
+            type: string
+            description: The course level, e.g., 'Beginner', 'Intermediate', 'Advanced'.
+        required: []
+- class_name: apollow.HomeworkChecker
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: homework_checker
+      description: Evaluate and provide feedback on a piece of homework text.
+      parameters:
+        type: object
+        properties:
+          homework_text:
+            type: string
+            description: The content of the homework to be checked.
+        required:
+        - homework_text
+- class_name: apollow.ExamPractice
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: exam_practice
+      description: Generate practice exam questions based on subject and difficulty
+        level.
+      parameters:
+        type: object
+        properties:
+          subject:
+            type: string
+            description: The subject for the practice exam, e.g., 'Mathematics', 'Physics'.
+          difficulty:
+            type: string
+            description: The difficulty level, e.g., 'Easy', 'Medium', 'Hard'.
+        required:
+        - subject
+- class_name: apollow.VocabularyTrainer
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: vocabulary_trainer
+      description: Generate vocabulary lists with definitions and example sentences
+        for language learning.
+      parameters:
+        type: object
+        properties:
+          language:
+            type: string
+            description: The target language, e.g., 'English', 'Spanish'.
+          level:
+            type: string
+            description: Proficiency level, e.g., 'Beginner', 'Intermediate', 'Advanced'.
+        required:
+        - language
+- class_name: apollow.GetStockInfo
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_stock_info
+      description: Fetch the latest stock data for a given ticker, including current
+        price and historical data.
+      parameters:
+        type: object
+        properties:
+          ticker:
+            type: string
+            description: Stock ticker symbol, e.g., 'AAPL' for Apple.
+        required:
+        - ticker
+- class_name: apollow.LoanRepaymentCalculator
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: loan_repayment_calculator
+      description: Calculate monthly loan repayment based on loan amount, interest
+        rate, and loan term.
+      parameters:
+        type: object
+        properties:
+          loan_amount:
+            type: number
+            description: The total loan amount.
+          interest_rate:
+            type: number
+            description: The annual interest rate (in percentage).
+          loan_term_years:
+            type: integer
+            description: The loan term in years.
+        required:
+        - loan_amount
+        - interest_rate
+        - loan_term_years
+- class_name: apollow.CurrencyConverter
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: currency_converter
+      description: Convert an amount from one currency to another using the current
+        exchange rate.
+      parameters:
+        type: object
+        properties:
+          amount:
+            type: number
+            description: The amount of money to convert.
+          from_currency:
+            type: string
+            description: The currency to convert from, e.g., 'USD' or 'EUR'.
+          to_currency:
+            type: string
+            description: The currency to convert to, e.g., 'EUR' or 'GBP'.
+        required:
+        - amount
+        - from_currency
+        - to_currency
+- class_name: apollow.InvestmentReturnCalculator
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: investment_return_calculator
+      description: Calculate the expected return on an investment based on initial
+        investment, annual return rate, and investment period.
+      parameters:
+        type: object
+        properties:
+          initial_investment:
+            type: number
+            description: The initial amount of money invested.
+          annual_return_rate:
+            type: number
+            description: The expected annual return rate (percentage).
+          investment_years:
+            type: integer
+            description: The number of years the investment will be held.
+        required:
+        - initial_investment
+        - annual_return_rate
+        - investment_years
+- class_name: apollow.GetLoanInterestRates
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_loan_interest_rates
+      description: Fetch the current interest rates for different types of loans.
+      parameters:
+        type: object
+        properties:
+          loan_type:
+            type: string
+            description: Type of loan, e.g., 'personal', 'mortgage', 'auto', 'student'.
+        required: []
+- class_name: apollow.HealthAdvice
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: health_advice
+      description: Get health advice based on age, gender, and health condition.
+      parameters:
+        type: object
+        properties:
+          age:
+            type: integer
+            description: Age of the person seeking health advice.
+          gender:
+            type: string
+            description: Gender of the person, such as 'male' or 'female'.
+          health_condition:
+            type: string
+            description: Health condition to provide tailored advice, such as 'diabetes'.
+        required:
+        - age
+        - gender
+- class_name: apollow.ExerciseRecommendation
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: exercise_recommendation
+      description: Recommend exercises based on health condition and fitness level.
+      parameters:
+        type: object
+        properties:
+          health_condition:
+            type: string
+            description: Health condition of the person, such as 'hypertension', 'arthritis'.
+          fitness_level:
+            type: string
+            description: 'The fitness level of the person. Must be one of: ''beginner'',
+              ''intermediate'', ''advanced''.'
+            enum:
+            - beginner
+            - intermediate
+            - advanced
+        required:
+        - fitness_level
+- class_name: apollow.DailyWaterIntake
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: daily_water_intake
+      description: Check the water intake on a specific date.
+      parameters:
+        type: object
+        properties:
+          date:
+            type: string
+            description: The date to check the water intake for, in format 'YYYY-MM-DD'.
+        required:
+        - date
+- class_name: apollow.SleepDuration
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: sleep_duration
+      description: Check the sleep duration for a specific date.
+      parameters:
+        type: object
+        properties:
+          date:
+            type: string
+            description: The date to check the sleep duration for, in format 'YYYY-MM-DD'.
+        required:
+        - date
+- class_name: apollow.SleepQualityChecker
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: sleep_quality_checker
+      description: Check sleep quality and provide suggestions for improvement based
+        on sleep data.
+      parameters:
+        type: object
+        properties:
+          sleep_hours:
+            type: integer
+            description: Number of hours of sleep per night.
+        required:
+        - sleep_hours
+- class_name: apollow.RecipeSearch
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: recipe_search
+      description: Search for recipes based on ingredients, cuisine, or dietary restrictions.
+      parameters:
+        type: object
+        properties:
+          keyword:
+            type: string
+            description: Keyword to search for, e.g., 'chicken', 'pasta'.
+          cuisine:
+            type: string
+            description: Cuisine type, e.g., 'Italian', 'Chinese'.
+          dietary_restriction:
+            type: string
+            description: Dietary restrictions, e.g., 'gluten-free', 'vegan'.
+        required: []
+- class_name: apollow.NutritionAnalysis
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: nutrition_analysis
+      description: Analyze the nutritional content of a given food item, including
+        calories, protein, carbs, fats, etc.
+      parameters:
+        type: object
+        properties:
+          food_item:
+            type: string
+            description: Name of the food item to analyze, e.g., 'Spaghetti Bolognese'.
+        required:
+        - food_item
+- class_name: apollow.SearchNews
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_news
+      description: Search for news articles by keyword, category, or date.
+      parameters:
+        type: object
+        properties:
+          keyword:
+            type: string
+            description: Keyword to search for in news articles, such as 'economy'.
+          category:
+            type: string
+            description: The category of news to search for.
+            enum:
+            - politics
+            - sports
+            - technology
+            - business
+            - health
+            - entertainment
+          date:
+            type: string
+            description: The date of the news in format YYYY-MM-DD.
+        required:
+        - keyword
+        - category
+        - date
+- class_name: apollow.GetTopHeadlines
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_top_headlines
+      description: Get the latest top headlines for a given news category or country.
+      parameters:
+        type: object
+        properties:
+          category:
+            type: string
+            description: The category of news for top headlines.
+            enum:
+            - politics
+            - sports
+            - technology
+            - business
+            - health
+            - entertainment
+          country:
+            type: string
+            description: Country code for regional headlines, e.g., 'us' for the United
+              States or 'uk' for the United Kingdom.
+        required:
+        - category
+- class_name: apollow.GetNewsSummary
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_news_summary
+      description: Get a summarized overview of news related to a specific topic.
+      parameters:
+        type: object
+        properties:
+          topic:
+            type: string
+            description: The topic to summarize news for, such as 'artificial intelligence'
+              or 'climate change'.
+        required:
+        - topic
+- class_name: apollow.SearchProducts
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: search_products
+      description: Search for products by keyword, category, or price range.
+      parameters:
+        type: object
+        properties:
+          keyword:
+            type: string
+            description: Keyword to search for, e.g., 'headphones'.
+          category:
+            type: string
+            description: The category of products to search for.
+            enum:
+            - electronics
+            - clothing
+            - home
+            - beauty
+            - sports
+            - books
+          min_price:
+            type: number
+            description: The minimum price for the search filter.
+          max_price:
+            type: number
+            description: The maximum price for the search filter.
+        required:
+        - category
+- class_name: apollow.GetTrendingProducts
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_trending_products
+      description: Get the current trending or popular products for a given category.
+      parameters:
+        type: object
+        properties:
+          category:
+            type: string
+            description: The category of products to get trending items for.
+            enum:
+            - electronics
+            - clothing
+            - home
+            - beauty
+            - sports
+            - books
+        required:
+        - category
+- class_name: apollow.CheckProductAvailability
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: check_product_availability
+      description: Check the availability of a product across different stores.
+      parameters:
+        type: object
+        properties:
+          product_name:
+            type: string
+            description: The name of the product to check, e.g., 'iPhone 15 Pro'.
+          location:
+            type: string
+            description: Optional location to filter stores, such as 'New York'.
+        required:
+        - product_name
+- class_name: apollow.GetProductDetails
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: get_product_details
+      description: Retrieve detailed information about a specific product.
+      parameters:
+        type: object
+        properties:
+          product_name:
+            type: string
+            description: The name of the product, e.g., 'MacBook Air M3'.
+        required:
+        - product_name
+- class_name: apollow.SubwayRouteSearch
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: subway_route_search
+      description: Find subway routes between two stations, including estimated travel
+        time, fare, and transfer details.
+      parameters:
+        type: object
+        properties:
+          start_station:
+            type: string
+            description: The starting subway station name, e.g., 'Times Square'.
+          end_station:
+            type: string
+            description: The destination subway station name, e.g., 'Brooklyn Bridge'.
+          preferred_route:
+            type: string
+            description: Optional. Preferred route type, e.g., 'fastest', 'least transfers',
+              or 'cheapest'.
+        required:
+        - start_station
+        - end_station

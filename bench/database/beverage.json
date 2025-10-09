@@ -1,0 +1,1157 @@
+{
+    "San Francisco": [
+        {
+            "beverage_id": "BE381",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE350",
+            "category": "coffee",
+            "brand": "Lavazza"
+        },
+        {
+            "beverage_id": "BE328",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE858",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE658",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE189",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE130",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE195",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE323",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE303",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE833",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE765",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE559",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE703",
+            "category": "energy drink",
+            "brand": "NOS"
+        },
+        {
+            "beverage_id": "BE384",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        }
+    ],
+    "Seattle": [
+        {
+            "beverage_id": "BE532",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE448",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE259",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE194",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE489",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE199",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE370",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE926",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE144",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE180",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE665",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE400",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE296",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE821",
+            "category": "energy drink",
+            "brand": "Rockstar"
+        },
+        {
+            "beverage_id": "BE171",
+            "category": "energy drink",
+            "brand": "NOS"
+        }
+    ],
+    "Los Angeles": [
+        {
+            "beverage_id": "BE181",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE975",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE338",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE564",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE750",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE954",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE463",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE314",
+            "category": "juice",
+            "brand": "Tropicana"
+        },
+        {
+            "beverage_id": "BE786",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE275",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE646",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE846",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE488",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE376",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE755",
+            "category": "energy drink",
+            "brand": "NOS"
+        }
+    ],
+    "San Diego": [
+        {
+            "beverage_id": "BE432",
+            "category": "coffee",
+            "brand": "Lavazza"
+        },
+        {
+            "beverage_id": "BE963",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE886",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE924",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE423",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE510",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE680",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE997",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE835",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE611",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE505",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE758",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE242",
+            "category": "energy drink",
+            "brand": "NOS"
+        },
+        {
+            "beverage_id": "BE352",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE862",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        }
+    ],
+    "Dallas": [
+        {
+            "beverage_id": "BE698",
+            "category": "coffee",
+            "brand": "Lavazza"
+        },
+        {
+            "beverage_id": "BE538",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE697",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE241",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE621",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE605",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE256",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE742",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE263",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE490",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE710",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE579",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE981",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE111",
+            "category": "energy drink",
+            "brand": "Rockstar"
+        },
+        {
+            "beverage_id": "BE796",
+            "category": "energy drink",
+            "brand": "NOS"
+        }
+    ],
+    "Houston": [
+        {
+            "beverage_id": "BE214",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE545",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE261",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE996",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE836",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE369",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE208",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE991",
+            "category": "juice",
+            "brand": "Tropicana"
+        },
+        {
+            "beverage_id": "BE740",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE482",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE880",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE265",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE431",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE600",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE119",
+            "category": "energy drink",
+            "brand": "Rockstar"
+        }
+    ],
+    "Chicago": [
+        {
+            "beverage_id": "BE345",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE159",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE346",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE849",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE597",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE935",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE775",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE586",
+            "category": "juice",
+            "brand": "Tropicana"
+        },
+        {
+            "beverage_id": "BE662",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE993",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE721",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE533",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE419",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE508",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE787",
+            "category": "energy drink",
+            "brand": "Rockstar"
+        }
+    ],
+    "Boston": [
+        {
+            "beverage_id": "BE562",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE223",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE353",
+            "category": "coffee",
+            "brand": "Lavazza"
+        },
+        {
+            "beverage_id": "BE121",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE702",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE667",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE172",
+            "category": "juice",
+            "brand": "Tropicana"
+        },
+        {
+            "beverage_id": "BE824",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE746",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE132",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE980",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE438",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE785",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE319",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE652",
+            "category": "energy drink",
+            "brand": "NOS"
+        }
+    ],
+    "New York": [
+        {
+            "beverage_id": "BE903",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE584",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE516",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE774",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE541",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE462",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE984",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE155",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE789",
+            "category": "juice",
+            "brand": "Tropicana"
+        },
+        {
+            "beverage_id": "BE845",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE447",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE919",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE294",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE649",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE243",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        }
+    ],
+    "Miami": [
+        {
+            "beverage_id": "BE573",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE355",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE995",
+            "category": "coffee",
+            "brand": "Lavazza"
+        },
+        {
+            "beverage_id": "BE200",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE151",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE767",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE871",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE969",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE342",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE592",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE318",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE985",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE102",
+            "category": "energy drink",
+            "brand": "NOS"
+        },
+        {
+            "beverage_id": "BE499",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE371",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        }
+    ],
+    "Orlando": [
+        {
+            "beverage_id": "BE813",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE848",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE902",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE403",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE322",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE693",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE421",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE158",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE588",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE620",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE182",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE971",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE169",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE791",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE982",
+            "category": "energy drink",
+            "brand": "Rockstar"
+        }
+    ],
+    "Washington": [
+        {
+            "beverage_id": "BE683",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE692",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE708",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE773",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE678",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE635",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE344",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE234",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE760",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE869",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE174",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE109",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE650",
+            "category": "energy drink",
+            "brand": "NOS"
+        },
+        {
+            "beverage_id": "BE618",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE235",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        }
+    ],
+    "Phoenix": [
+        {
+            "beverage_id": "BE478",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE391",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE548",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE769",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE641",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE108",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE206",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE999",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE237",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE860",
+            "category": "beer",
+            "brand": "Heineken"
+        },
+        {
+            "beverage_id": "BE666",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE378",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE451",
+            "category": "energy drink",
+            "brand": "Rockstar"
+        },
+        {
+            "beverage_id": "BE308",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE803",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        }
+    ],
+    "Portland": [
+        {
+            "beverage_id": "BE966",
+            "category": "coffee",
+            "brand": "Luckin Coffee"
+        },
+        {
+            "beverage_id": "BE152",
+            "category": "coffee",
+            "brand": "Tim Hortons"
+        },
+        {
+            "beverage_id": "BE749",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE103",
+            "category": "tea",
+            "brand": "Gong Cha"
+        },
+        {
+            "beverage_id": "BE441",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE889",
+            "category": "tea",
+            "brand": "Heytea"
+        },
+        {
+            "beverage_id": "BE859",
+            "category": "juice",
+            "brand": "Tropicana"
+        },
+        {
+            "beverage_id": "BE552",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE664",
+            "category": "juice",
+            "brand": "Minute Maid"
+        },
+        {
+            "beverage_id": "BE177",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE807",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE252",
+            "category": "beer",
+            "brand": "Snow Beer"
+        },
+        {
+            "beverage_id": "BE696",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        },
+        {
+            "beverage_id": "BE251",
+            "category": "energy drink",
+            "brand": "Red Bull"
+        },
+        {
+            "beverage_id": "BE540",
+            "category": "energy drink",
+            "brand": "Monster"
+        }
+    ],
+    "Las Vegas": [
+        {
+            "beverage_id": "BE473",
+            "category": "coffee",
+            "brand": "Costa Coffee"
+        },
+        {
+            "beverage_id": "BE915",
+            "category": "coffee",
+            "brand": "Starbucks"
+        },
+        {
+            "beverage_id": "BE140",
+            "category": "coffee",
+            "brand": "Lavazza"
+        },
+        {
+            "beverage_id": "BE782",
+            "category": "tea",
+            "brand": "Naixue"
+        },
+        {
+            "beverage_id": "BE205",
+            "category": "tea",
+            "brand": "CoCo"
+        },
+        {
+            "beverage_id": "BE898",
+            "category": "tea",
+            "brand": "Happy Lemon"
+        },
+        {
+            "beverage_id": "BE867",
+            "category": "juice",
+            "brand": "Florida's Natural"
+        },
+        {
+            "beverage_id": "BE258",
+            "category": "juice",
+            "brand": "Sunkist"
+        },
+        {
+            "beverage_id": "BE266",
+            "category": "juice",
+            "brand": "Dole"
+        },
+        {
+            "beverage_id": "BE283",
+            "category": "beer",
+            "brand": "Tsingtao"
+        },
+        {
+            "beverage_id": "BE854",
+            "category": "beer",
+            "brand": "Corona"
+        },
+        {
+            "beverage_id": "BE440",
+            "category": "beer",
+            "brand": "Budweiser"
+        },
+        {
+            "beverage_id": "BE906",
+            "category": "energy drink",
+            "brand": "NOS"
+        },
+        {
+            "beverage_id": "BE818",
+            "category": "energy drink",
+            "brand": "Monster"
+        },
+        {
+            "beverage_id": "BE210",
+            "category": "energy drink",
+            "brand": "Eastroc Super Drink"
+        }
+    ]
+}

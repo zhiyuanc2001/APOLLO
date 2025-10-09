@@ -1,0 +1,182 @@
+{
+    "Alice": {
+        "name": "Alice",
+        "city": "Orlando",
+        "home_address": "234 Lake Eola Park",
+        "company_address": "100 International Drive",
+        "profile": "An employee of a non-profit organization who bridging health and social services",
+        "age": "32",
+        "gender": "female"
+    },
+    "Charlie": {
+        "name": "Charlie",
+        "city": "Washington",
+        "home_address": "110 Smithsonian Street",
+        "company_address": "520 Adams Morgan",
+        "profile": "A science communicator who showcases the illustrator's work on their popular science blog",
+        "age": "30",
+        "gender": "male"
+    },
+    "David": {
+        "name": "David",
+        "city": "San Diego",
+        "home_address": "1555 Mission Bay Rd",
+        "company_address": "210 Balboa Park Ave",
+        "profile": "A social scientist studying the impact of fake news on society and human behavior",
+        "age": "35",
+        "gender": "male"
+    },
+    "Emily": {
+        "name": "Emily",
+        "city": "Orlando",
+        "home_address": "802 Lake Nona Blvd",
+        "company_address": "888 Universal Blvd",
+        "profile": "A dental assistant who assists during procedures and ensures a smooth workflow in the clinic",
+        "age": "28",
+        "gender": "female"
+    },
+    "Frank": {
+        "name": "Frank",
+        "city": "Miami",
+        "home_address": "49 Miami Seaquarium",
+        "company_address": "88 Biscayne Blvd",
+        "profile": "An aspiring historian who seeks guidance on crafting a compelling book proposal",
+        "age": "30",
+        "gender": "male"
+    },
+    "Grace": {
+        "name": "Grace",
+        "city": "San Francisco",
+        "home_address": "45 Lombard Street",
+        "company_address": "342 Ocean Beach Rd",
+        "profile": "A forum moderator with vast knowledge in kernel architecture and Linux distributions",
+        "age": "37",
+        "gender": "female"
+    },
+    "Hannah": {
+        "name": "Hannah",
+        "city": "San Diego",
+        "home_address": "1357 Hillcrest Blvd",
+        "company_address": "500 Coronado Island Dr",
+        "profile": "A mental health professional who helps the star maintain focus and handle the pressures of her career",
+        "age": "42",
+        "gender": "female"
+    },
+    "Ivy": {
+        "name": "Ivy",
+        "city": "New York",
+        "home_address": "321 Madison Avenue",
+        "company_address": "83 Williamsburg Ave",
+        "profile": "A health tech entrepreneur looking to create an innovative solution for remote health monitoring",
+        "age": "32",
+        "gender": "female"
+    },
+    "Jack": {
+        "name": "Jack",
+        "city": "Chicago",
+        "home_address": "600 The Loop Street",
+        "company_address": "50 Museum Campus Dr",
+        "profile": "A young poet who writes about their experiences in Syria and shares their work with the community",
+        "age": "22",
+        "gender": "male"
+    },
+    "Karen": {
+        "name": "Karen",
+        "city": "Miami",
+        "home_address": "110 Key Biscayne",
+        "company_address": "200 Ocean Drive",
+        "profile": "A nature photographer who wants to showcase their stunning photographs with sustainable and unique frames",
+        "age": "35",
+        "gender": "female"
+    },
+    "Leo": {
+        "name": "Leo",
+        "city": "Phoenix",
+        "home_address": "77 Sun Devil Lane",
+        "company_address": "215 Sunnyslope Drive",
+        "profile": "A top-scoring player in the local league who is also eyeing a professional career in the NHL",
+        "age": "19",
+        "gender": "male"
+    },
+    "Mia": {
+        "name": "Mia",
+        "city": "Houston",
+        "home_address": "110 Midtown Road",
+        "company_address": "909 Heights Lane",
+        "profile": "A city council member responsible for overseeing the city's regulation of gambling establishments",
+        "age": "40",
+        "gender": "female"
+    },
+    "Nathan": {
+        "name": "Nathan",
+        "city": "San Diego",
+        "home_address": "555 Petco Park Blvd",
+        "company_address": "210 Balboa Park Ave",
+        "profile": "A new media reporter from CNN",
+        "age": "30",
+        "gender": "male"
+    },
+    "Olivia": {
+        "name": "Olivia",
+        "city": "Seattle",
+        "home_address": "789 Queen Anne Avenue",
+        "company_address": "420 Space Needle Drive",
+        "profile": "A stylish sales representative specializing in eco-friendly furniture lines",
+        "age": "28",
+        "gender": "female"
+    },
+    "Paul": {
+        "name": "Paul",
+        "city": "Houston",
+        "home_address": "212 Houston Zoo Rd",
+        "company_address": "110 Midtown Road",
+        "profile": "A journalist specializing in government affairs, covering a wide range of policy issues",
+        "age": "35",
+        "gender": "male"
+    },
+    "Quinn": {
+        "name": "Quinn",
+        "city": "Phoenix",
+        "home_address": "55 Desert Ridge Dr",
+        "company_address": "608 Desert Botanical Rd",
+        "profile": "A sociologist specializing in adolescent development and peer influence",
+        "age": "34",
+        "gender": "female"
+    },
+    "Rachel": {
+        "name": "Rachel",
+        "city": "New York",
+        "home_address": "234 Wall Street",
+        "company_address": "333 Chelsea Market",
+        "profile": "An eco-friendly lifestyle podcaster who features change-makers and promotes sustainable living",
+        "age": "30",
+        "gender": "female"
+    },
+    "Sam": {
+        "name": "Sam",
+        "city": "Seattle",
+        "home_address": "345 Wallingford Way",
+        "company_address": "901 University Street",
+        "profile": "An atheist, philosophy lecturer who encourages open dialog about faith and belief systems",
+        "age": "35",
+        "gender": "male"
+    },
+    "Tina": {
+        "name": "Tina",
+        "city": "Portland",
+        "home_address": "905 Ladd's Addition",
+        "company_address": "257 Division Street",
+        "profile": "An IT project manager who adopted extreme programming (XP) methodologies on his own team",
+        "age": "35",
+        "gender": "female"
+    },
+    "Uma": {
+        "name": "Uma",
+        "city": "Miami",
+        "home_address": "707 Brickell Avenue",
+        "company_address": "145 South Beach Rd",
+        "profile": "An independent innovation consultant with a love for boxing",
+        "age": "32",
+        "gender": "female"
+    }
+}

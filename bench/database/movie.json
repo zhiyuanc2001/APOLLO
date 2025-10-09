@@ -1,0 +1,1674 @@
+{
+    "2025-05-18": [
+        {
+            "movie_id": "125",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "350",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "242",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "792",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "189",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "532",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "130",
+            "title": "The Hangover",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "323",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "617",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "127",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "303",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "529",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "559",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "384",
+            "title": "Jurassic Park",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "877",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "814",
+            "title": "John Wick",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "448",
+            "title": "Dumb and Dumber",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "259",
+            "title": "A Walk to Remember",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "881",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "204",
+            "title": "The Pursuit of Happyness",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "489",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "467",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "718",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "926",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "847",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-05-19": [
+        {
+            "movie_id": "649",
+            "title": "Terminator 2: Judgment Day",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "487",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "665",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "949",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "982",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "691",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "821",
+            "title": "Bridesmaids",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "146",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "891",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "181",
+            "title": "A Beautiful Mind",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "987",
+            "title": "The Dark Knight",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "564",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "266",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "463",
+            "title": "Avatar",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "786",
+            "title": "Fight Club",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "818",
+            "title": "Gladiator",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "723",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "646",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "267",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "488",
+            "title": "Slumdog Millionaire",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "755",
+            "title": "Gladiator",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "324",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "963",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "334",
+            "title": "Inception",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "924",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-05-20": [
+        {
+            "movie_id": "510",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "167",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "680",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "317",
+            "title": "Avatar",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "505",
+            "title": "Slumdog Millionaire",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "246",
+            "title": "Terminator 2: Judgment Day",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "352",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "651",
+            "title": "500 Days of Summer",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "864",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "538",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "508",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "241",
+            "title": "Anchorman",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "605",
+            "title": "500 Days of Summer",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "873",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "981",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "256",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "911",
+            "title": "Step Brothers",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "710",
+            "title": "Notting Hill",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "494",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "579",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "357",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "111",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "798",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "868",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "887",
+            "title": "A Beautiful Mind",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-05-21": [
+        {
+            "movie_id": "214",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "545",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "103",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "612",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "619",
+            "title": "The Godfather",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "991",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "961",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "482",
+            "title": "500 Days of Summer",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "652",
+            "title": "The Matrix",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "100",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "431",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "119",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "471",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "345",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "346",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "180",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "849",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "935",
+            "title": "Before Sunrise",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "878",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "884",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "231",
+            "title": "John Wick",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "662",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "371",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "993",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "533",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-02": [
+        {
+            "movie_id": "125",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "350",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "242",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "792",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "189",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "532",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "130",
+            "title": "The Hangover",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "323",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "617",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "127",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "303",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "529",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "559",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "384",
+            "title": "Jurassic Park",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "877",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "814",
+            "title": "John Wick",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "448",
+            "title": "Dumb and Dumber",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "259",
+            "title": "A Walk to Remember",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "881",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "204",
+            "title": "The Pursuit of Happyness",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "489",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "467",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "718",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "926",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "847",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-03": [
+        {
+            "movie_id": "649",
+            "title": "Terminator 2: Judgment Day",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "487",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "665",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "949",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "982",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "691",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "821",
+            "title": "Bridesmaids",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "146",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "891",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "181",
+            "title": "A Beautiful Mind",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "987",
+            "title": "The Dark Knight",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "564",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "266",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "463",
+            "title": "Avatar",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "786",
+            "title": "Fight Club",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "818",
+            "title": "Gladiator",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "723",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "646",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "267",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "488",
+            "title": "Slumdog Millionaire",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "755",
+            "title": "Gladiator",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "324",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "963",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "334",
+            "title": "Inception",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "924",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-04": [
+        {
+            "movie_id": "510",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "167",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "680",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "317",
+            "title": "Avatar",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "505",
+            "title": "Slumdog Millionaire",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "246",
+            "title": "Terminator 2: Judgment Day",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "352",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "651",
+            "title": "500 Days of Summer",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "864",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "538",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "508",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "241",
+            "title": "Anchorman",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "605",
+            "title": "500 Days of Summer",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "873",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "981",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "256",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "911",
+            "title": "Step Brothers",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "710",
+            "title": "Notting Hill",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "494",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "579",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "357",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "111",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "798",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "868",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "887",
+            "title": "A Beautiful Mind",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-05": [
+        {
+            "movie_id": "214",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "545",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "103",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "612",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "619",
+            "title": "The Godfather",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "991",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "961",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "482",
+            "title": "500 Days of Summer",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "652",
+            "title": "The Matrix",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "100",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "431",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "119",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "471",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "345",
+            "title": "Star Wars: A New Hope",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "346",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "180",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "849",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "935",
+            "title": "Before Sunrise",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "878",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "884",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "231",
+            "title": "John Wick",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "662",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "371",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "993",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "533",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-06": [
+        {
+            "movie_id": "806",
+            "title": "The Dark Knight",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "830",
+            "title": "Bridesmaids",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "787",
+            "title": "A Walk to Remember",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "548",
+            "title": "Avatar",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "562",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "353",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "165",
+            "title": "Bridesmaids",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "121",
+            "title": "Pretty Woman",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "667",
+            "title": "Jurassic Park",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "702",
+            "title": "Fight Club",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "107",
+            "title": "The Dark Knight",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "824",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "169",
+            "title": "The Notebook",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "980",
+            "title": "Inception",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "172",
+            "title": "The Pursuit of Happyness",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "343",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "785",
+            "title": "Mean Girls",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "319",
+            "title": "Before Sunrise",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "235",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "690",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "348",
+            "title": "Terminator 2: Judgment Day",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "516",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "196",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "774",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "462",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-07": [
+        {
+            "movie_id": "520",
+            "title": "Inception",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "984",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "789",
+            "title": "The Notebook",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "162",
+            "title": "Interstellar",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "845",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "919",
+            "title": "The Matrix",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "354",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "294",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "243",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "287",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "573",
+            "title": "Gladiator",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "995",
+            "title": "Bridesmaids",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "553",
+            "title": "Pride and Prejudice",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "200",
+            "title": "Back to the Future",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "767",
+            "title": "Forrest Gump",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "956",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "195",
+            "title": "The Hangover",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "270",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "597",
+            "title": "Arrival",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "318",
+            "title": "Slumdog Millionaire",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "160",
+            "title": "Inception",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "102",
+            "title": "Step Brothers",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "902",
+            "title": "Notting Hill",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "392",
+            "title": "E.T. the Extra-Terrestrial",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "813",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ],
+    "2025-06-08": [
+        {
+            "movie_id": "777",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "258",
+            "title": "The 40-Year-Old Virgin",
+            "genre": "comedy",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "403",
+            "title": "La La Land",
+            "genre": "romance",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "159",
+            "title": "Blade Runner 2049",
+            "genre": "sci-fi",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "853",
+            "title": "Whiplash",
+            "genre": "drama",
+            "cinema": "AMC Theatres"
+        },
+        {
+            "movie_id": "865",
+            "title": "Casino Royale",
+            "genre": "action",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "158",
+            "title": "Anchorman",
+            "genre": "comedy",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "698",
+            "title": "The Notebook",
+            "genre": "romance",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "614",
+            "title": "E.T. the Extra-Terrestrial",
+            "genre": "sci-fi",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "261",
+            "title": "The Green Mile",
+            "genre": "drama",
+            "cinema": "Regal Cinemas"
+        },
+        {
+            "movie_id": "620",
+            "title": "Die Hard",
+            "genre": "action",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "971",
+            "title": "Superbad",
+            "genre": "comedy",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "170",
+            "title": "Titanic",
+            "genre": "romance",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "791",
+            "title": "Jurassic Park",
+            "genre": "sci-fi",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "513",
+            "title": "Fight Club",
+            "genre": "drama",
+            "cinema": "Cinemark Theatres"
+        },
+        {
+            "movie_id": "683",
+            "title": "Mad Max: Fury Road",
+            "genre": "action",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "692",
+            "title": "Bridesmaids",
+            "genre": "comedy",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "140",
+            "title": "Crazy Rich Asians",
+            "genre": "romance",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "183",
+            "title": "Jurassic Park",
+            "genre": "sci-fi",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "773",
+            "title": "Good Will Hunting",
+            "genre": "drama",
+            "cinema": "Marcus Theatres"
+        },
+        {
+            "movie_id": "678",
+            "title": "Mission: Impossible - Fallout",
+            "genre": "action",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "423",
+            "title": "Home Alone",
+            "genre": "comedy",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "309",
+            "title": "A Walk to Remember",
+            "genre": "romance",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "344",
+            "title": "Avatar",
+            "genre": "sci-fi",
+            "cinema": "Harkins Theatres"
+        },
+        {
+            "movie_id": "234",
+            "title": "A Beautiful Mind",
+            "genre": "drama",
+            "cinema": "Harkins Theatres"
+        }
+    ]
+}

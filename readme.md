@@ -4,6 +4,13 @@
 
 This repository contains the code for our paper **Towards Preference Following in Tool Calling Language Agents.**
 
+### t-SNE of MultiWOZ and APOLLO
+
+![t-SNE visualization of MultiWOZ and APOLLO data](tsne.jpg)
+
+The figure shows that our sessions form multiple well-separated semantic clusters, consistent with diverse domains, whereas MultiWOZ concentrates into a small number of dense clusters.
+
+
 ### Code Structure
 
 Our code structure is as follows:
